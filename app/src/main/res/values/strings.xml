@@ -1,0 +1,57 @@
+<resources>
+    <string name="app_name">Surya AI</string>
+    <string name="header_title">Surya AI</string>
+    <string name="header_tagline">Light • Energy • Knowledge</string>
+    <string name="action_new_chat">New Chat</string>
+    <string name="cd_surya_logo">Surya AI glowing sun emblem</string>
+    <string name="cd_new_chat">Start a new chat</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_stop_generating">Stop generating</string>
+    <string name="cd_voice_input">Start voice input</string>
+    <string name="cd_voice_stop">Stop listening</string>
+    <string name="cd_copy_response">Copy response</string>
+    <string name="cd_copied_response">Response copied</string>
+    <string name="cd_share_response">Share response</string>
+    <string name="cd_scroll_to_bottom">Scroll to latest message</string>
+    <string name="cd_dismiss_notice">Dismiss notice</string>
+    <string name="welcome_greeting">Namaste! Main Surya AI hoon. Aaj kya madad karoon?</string>
+    <string name="welcome_subtitle">Ask freely in Hindi, English, or Hinglish — I reply in your language.</string>
+    <string name="welcome_quick_prompts_label">TRY ASKING</string>
+
+    <!-- 4 Quick-action chips tailored for Indian users -->
+    <string name="chip_shayari_title">शायरी या स्टोरी लिखो</string>
+    <string name="chip_shayari_subtitle">Write Shayari or Story</string>
+    <string name="chip_shayari_prompt">शायरी या स्टोरी लिखो — एक दिल छू लेने वाली हिंदी शायरी और छोटी प्रेरक कहानी सुनाओ।</string>
+
+    <string name="chip_study_title">पढ़ाई में मदद करो</string>
+    <string name="chip_study_subtitle">Help with Studies</string>
+    <string name="chip_study_prompt">पढ़ाई में मदद करो — बोर्ड एग्जाम या कॉम्पिटिटिव एग्जाम की तैयारी के स्मार्ट टिप्स और टाइम टेबल बताओ।</string>
+
+    <string name="chip_reels_title">यूट्यूब/रील्स आइडिया दो</string>
+    <string name="chip_reels_subtitle">YouTube/Reels Ideas</string>
+    <string name="chip_reels_prompt">यूट्यूब/रील्स आइडिया दो — भारतीय ऑडियंस के लिए वायरल होने वाले 5 ताज़ा कंटेंट आइडिया बताओ।</string>
+
+    <string name="chip_business_title">बिज़नेस आइडिया बताओ</string>
+    <string name="chip_business_subtitle">Business Ideas</string>
+    <string name="chip_business_prompt">बिज़नेस आइडिया बताओ — कम निवेश में भारत में शुरू होने वाले बेस्ट साइड बिज़नेस आइडिया समझाओ।</string>
+
+    <string name="input_placeholder">Kuch bhi poochein... / Ask anything…</string>
+    <string name="voice_listening_hi">Sun raha hoon (Hindi)… Boliye</string>
+    <string name="voice_listening_en">Listening (English India)… Speak now</string>
+    <string name="voice_lang_hindi">हिंदी</string>
+    <string name="voice_lang_english">EN-IN</string>
+    <string name="voice_unavailable">Voice input is not available on this device.</string>
+    <string name="voice_permission_denied">Microphone permission is needed for voice input.</string>
+    <string name="voice_no_match">Didn\'t catch that. Please try speaking again.</string>
+
+    <string name="notice_preview_mode">Preview mode: Sample responses only. Enable Firebase to connect live Gemini AI.</string>
+    <string name="badge_sample_response">Sample response • Firebase required for live AI</string>
+    <string name="badge_sample_short">Sample • Needs Firebase</string>
+    <string name="label_copy">Copy</string>
+    <string name="label_copied">Copied</string>
+    <string name="label_share">Share</string>
+    <string name="snackbar_copied">Copied to clipboard</string>
+    <string name="snackbar_new_chat">Started a fresh chat</string>
+    <string name="share_chooser_title">Share Surya AI reply</string>
+    <string name="ai_thinking_label">Surya AI soch raha hai…</string>
+</resources>
